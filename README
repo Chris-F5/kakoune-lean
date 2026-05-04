@@ -1,0 +1,11 @@
+INSTALLING
+----------
+
+In your kakoune config `~/.config/kak`,
+create a directory `lean` and add copy the following files into it
+  - `lean.kak`
+  - `lean_abbreviations.json`
+  - `lean-lean_abbreviations.pl`
+
+Then source `lean.kak` in your config or link it into kakounes `autoload`
+directory.
